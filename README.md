@@ -59,3 +59,22 @@ Then in GitHub → repository **Settings → Pages**: custom domain `digitalprom
 
 - Internal links use root-relative paths (`/about.html` etc.), which work on the custom domain. On the `github.io` project subpath the styling/links will not resolve — use the custom domain.
 - No build step, no dependencies, no tracking scripts.
+
+## Buyer guides (articles/)
+
+- `articles/jvzoo-vs-warriorplus.html` — JVZoo vs WarriorPlus marketplaces compared
+- `articles/how-to-spot-fake-digital-product-reviews.html` — spotting fake/thin affiliate reviews
+- `articles/digital-product-upsells-and-refunds.html` — funnels, OTOs, subscriptions, guarantees
+- `articles/before-you-buy-a-digital-product.html` — pre-purchase checklist for software/AI/courses
+
+All four are original, general guides with no affiliate links, internal links between them, and disclosure notices.
+
+## Template & cadence (adapted, original)
+
+Homepage flow: disclosure bar → hero promise + category chips → latest reviews → category tabs → buyer guides → how we review → publishing rhythm → FAQ → disclosure footer.
+
+Review flow (`review-template.html` v2): disclosure bar → title/meta → quick verdict box (score, best for, avoid if, front-end + full funnel price, guarantee, CTA) → contents → what it is → vendor → features vs claims → testing notes → who it suits/avoid → pros & cons → pricing & OTO table (consider/skip per upsell) → bonuses only if real → scoring → FAQ → alternatives → final verdict → updates log.
+
+Cadence: launch watch (JVZoo/WarriorPlus calendars) → shortlist → testing window → publish review → re-check prices/terms and date updates; retire stale reviews. Quality over launch-day speed: no review before testing.
+
+> Note: the `CNAME` file is created by GitHub when the custom domain is saved in Settings → Pages after DNS is in place; until then the site serves from the github.io address.
