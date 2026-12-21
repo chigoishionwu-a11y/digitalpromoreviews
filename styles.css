@@ -36,3 +36,22 @@ th{background:#eef4f1}
 .site-footer a{color:#fff}
 .site-footer .muted{color:#a9bfb5}
 @media (max-width:640px){.hero{padding-top:40px}}
+
+.disclosure-bar{background:#fff8db;color:#4a3f00;font-size:.88rem;padding:8px 0;text-align:center}
+.disclosure-bar a{color:#6b5a00;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;padding:0;list-style:none}
+.chips a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:.92rem}
+.chips a:hover{border-color:var(--accent);color:var(--accent)}
+.chips .count{color:var(--muted);font-size:.85em}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin:6px 10px 6px 0}
+.btn.secondary{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+.meta{color:var(--muted);font-size:.9rem}
+.tag{display:inline-block;background:#eef4f1;color:var(--accent);border-radius:6px;padding:2px 8px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.verdict{background:#fff;border:2px solid var(--accent);border-radius:14px;padding:22px;margin:20px 0}
+.verdict h2{margin-top:0}
+.score{font-size:2rem;font-weight:800;color:var(--accent)}
+.toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin:20px 0}
+.toc ol{margin:8px 0;padding-left:20px}
+.proscons{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.faq h3{margin-top:22px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--accent);text-decoration:underline}
