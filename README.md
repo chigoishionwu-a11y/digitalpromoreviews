@@ -1,77 +1,21 @@
-# Digital Promo Reviews, digitalpromoreviews.com
+# Digital Promo Reviews
 
-Honest, evidence-based reviews of digital products, software and online tools.
-Hosted free on **GitHub Pages** from this repository (`main` branch, root folder).
+Simple reviews of digital products, software, AI tools and courses. The site is hosted free on GitHub Pages.
 
-- Live site: https://digitalpromoreviews.com/
-- Pages fallback: https://chigoishionwu-a11y.github.io/digitalpromoreviews/
-- Repository: https://github.com/chigoishionwu-a11y/digitalpromoreviews
+Live site: https://digitalpromoreviews.com/
 
-## Site structure
+Repository: https://github.com/chigoishionwu-a11y/digitalpromoreviews
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | Homepage: categories, latest reviews, how we review, affiliate disclosure summary |
-| `about.html` | About and how we review, scoring criteria |
-| `disclosure.html` | Affiliate disclosure |
-| `privacy.html` | Privacy (no analytics/tracking at launch) |
-| `404.html` | Not-found page |
-| `styles.css` | Site stylesheet |
-| `sitemap.xml` | Sitemap (update when adding pages/reviews) |
-| `robots.txt` | Crawler rules + sitemap location |
-| `CNAME` | Custom domain for GitHub Pages (`digitalpromoreviews.com`) |
+## How reviews work
 
-## Editorial rules
+We read the product information carefully. That includes the sales page, the feature list, the pricing, the extra offers and the refund terms.
 
-- **No fake reviews.** No invented ratings, testimonials, results or screenshots.
-- Reviews are published only after genuine testing, or clearly labelled desk research with no test score.
-- Every review states how it was tested, full pricing (including renewals/upsells), pros, cons, who should avoid it, and a last-checked date.
-- Affiliate links are disclosed on the page before the first such link and use `rel="sponsored nofollow"`. See `disclosure.html`.
-- At launch (21 December 2026) **no reviews have been published yet**, the homepage says so openly.
+Each review explains what the product does and who it is for. It lists the advantages and the disadvantages. It finishes with a score out of five, and that score is our opinion.
 
-## Adding a review
+## Pages
 
-2. Replace every `[BRACKETED]` placeholder with real findings; delete sections that do not apply.
-3. Add the review to `index.html` (Latest reviews) and to `sitemap.xml` with the current date.
-4. Commit to `main`, GitHub Pages redeploys automatically.
+The homepage is in index.html. The about page is in about.html. The privacy page is in privacy.html. Buyer guides are in the articles folder. The sitemap is in sitemap.xml, and robots.txt points to it.
 
-## DNS (Dynadot) for GitHub Pages
+## DNS
 
-Domain: `digitalpromoreviews.com` (registered at Dynadot).
-
-In Dynadot → My Domains → digitalpromoreviews.com → DNS settings, use **Dynadot DNS** and set:
-
-| Type | Host | Value | TTL |
-| --- | --- | --- | --- |
-| A | (blank / @) | `185.199.108.153` | default |
-| A | (blank / @) | `185.199.109.153` | default |
-| A | (blank / @) | `185.199.110.153` | default |
-| A | (blank / @) | `185.199.111.153` | default |
-| CNAME | `www` | `chigoishionwu-a11y.github.io` | default |
-
-Remove any conflicting A/AAAA/CNAME records for `@` and `www` (for example Dynadot parking/forwarding records). Do not remove MX/TXT records used for email, if any.
-
-Then in GitHub → repository **Settings → Pages**: custom domain `digitalpromoreviews.com`, wait for the DNS check to pass, then tick **Enforce HTTPS** once the certificate is issued (can take up to 24 hours; usually much less).
-
-## Notes
-
-- Internal links use root-relative paths (`/about.html` etc.), which work on the custom domain. On the `github.io` project subpath the styling/links will not resolve, use the custom domain.
-- No build step, no dependencies, no tracking scripts.
-
-## Buyer guides (articles/)
-
-- `articles/jvzoo-vs-warriorplus.html`, JVZoo vs WarriorPlus marketplaces compared
-- `articles/how-to-spot-fake-digital-product-reviews.html`, spotting fake/thin affiliate reviews
-- `articles/digital-product-upsells-and-refunds.html`, funnels, OTOs, subscriptions, guarantees
-- `articles/before-you-buy-a-digital-product.html`, pre-purchase checklist for software/AI/courses
-
-All four are original, general guides with no affiliate links, internal links between them, and disclosure notices.
-
-## Template & cadence (adapted, original)
-
-Homepage flow: disclosure bar → hero promise + category chips → latest reviews → category tabs → buyer guides → how we review → publishing rhythm → FAQ → disclosure footer.
-
-
-Cadence: launch watch (JVZoo/WarriorPlus calendars) → shortlist → testing window → publish review → re-check prices/terms and date updates; retire stale reviews. Quality over launch-day speed: no review before testing.
-
-> Note: the `CNAME` file is created by GitHub when the custom domain is saved in Settings → Pages after DNS is in place; until then the site serves from the github.io address.
+The domain is registered at Dynadot. The apex domain uses four A records for GitHub Pages, which are 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153. The www subdomain is a CNAME to chigoishionwu-a11y.github.io. GitHub Pages has the custom domain set to digitalpromoreviews.com, and HTTPS is enforced.
