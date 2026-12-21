@@ -37,8 +37,6 @@ th{background:#eef4f1}
 .site-footer .muted{color:#a9bfb5}
 @media (max-width:640px){.hero{padding-top:40px}}
 
-.disclosure-bar{background:#fff8db;color:#4a3f00;font-size:.88rem;padding:8px 0;text-align:center}
-.disclosure-bar a{color:#6b5a00;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;padding:0;list-style:none}
 .chips a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:.92rem}
 .chips a:hover{border-color:var(--accent);color:var(--accent)}
