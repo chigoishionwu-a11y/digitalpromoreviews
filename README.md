@@ -12,7 +12,7 @@ Hosted free on **GitHub Pages** from this repository (`main` branch, root folder
 | File | Purpose |
 | --- | --- |
 | `index.html` | Homepage: categories, latest reviews, how we review, affiliate disclosure summary |
-| `about.html` | About and review methodology, scoring criteria |
+| `about.html` | About and how we review, scoring criteria |
 | `disclosure.html` | Affiliate disclosure |
 | `privacy.html` | Privacy (no analytics/tracking at launch) |
 | `404.html` | Not-found page |
