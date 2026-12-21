@@ -15,7 +15,6 @@ Hosted free on **GitHub Pages** from this repository (`main` branch, root folder
 | `about.html` | About and review methodology, scoring criteria |
 | `disclosure.html` | Affiliate disclosure |
 | `privacy.html` | Privacy (no analytics/tracking at launch) |
-| `review-template.html` | Template every review must follow, copy to `reviews/product-name.html` |
 | `404.html` | Not-found page |
 | `styles.css` | Site stylesheet |
 | `sitemap.xml` | Sitemap (update when adding pages/reviews) |
@@ -32,7 +31,6 @@ Hosted free on **GitHub Pages** from this repository (`main` branch, root folder
 
 ## Adding a review
 
-1. Copy `review-template.html` to `reviews/product-name.html`.
 2. Replace every `[BRACKETED]` placeholder with real findings; delete sections that do not apply.
 3. Add the review to `index.html` (Latest reviews) and to `sitemap.xml` with the current date.
 4. Commit to `main`, GitHub Pages redeploys automatically.
@@ -73,7 +71,6 @@ All four are original, general guides with no affiliate links, internal links be
 
 Homepage flow: disclosure bar → hero promise + category chips → latest reviews → category tabs → buyer guides → how we review → publishing rhythm → FAQ → disclosure footer.
 
-Review flow (`review-template.html` v2): disclosure bar → title/meta → quick verdict box (score, best for, avoid if, front-end + full funnel price, guarantee, CTA) → contents → what it is → vendor → features vs claims → testing notes → who it suits/avoid → pros & cons → pricing & OTO table (consider/skip per upsell) → bonuses only if real → scoring → FAQ → alternatives → final verdict → updates log.
 
 Cadence: launch watch (JVZoo/WarriorPlus calendars) → shortlist → testing window → publish review → re-check prices/terms and date updates; retire stale reviews. Quality over launch-day speed: no review before testing.
 
