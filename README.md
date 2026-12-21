@@ -1,4 +1,4 @@
-# Digital Promo Reviews — digitalpromoreviews.com
+# Digital Promo Reviews, digitalpromoreviews.com
 
 Honest, evidence-based reviews of digital products, software and online tools.
 Hosted free on **GitHub Pages** from this repository (`main` branch, root folder).
@@ -15,7 +15,7 @@ Hosted free on **GitHub Pages** from this repository (`main` branch, root folder
 | `about.html` | About and review methodology, scoring criteria |
 | `disclosure.html` | Affiliate disclosure |
 | `privacy.html` | Privacy (no analytics/tracking at launch) |
-| `review-template.html` | Template every review must follow — copy to `reviews/product-name.html` |
+| `review-template.html` | Template every review must follow, copy to `reviews/product-name.html` |
 | `404.html` | Not-found page |
 | `styles.css` | Site stylesheet |
 | `sitemap.xml` | Sitemap (update when adding pages/reviews) |
@@ -28,14 +28,14 @@ Hosted free on **GitHub Pages** from this repository (`main` branch, root folder
 - Reviews are published only after genuine testing, or clearly labelled desk research with no test score.
 - Every review states how it was tested, full pricing (including renewals/upsells), pros, cons, who should avoid it, and a last-checked date.
 - Affiliate links are disclosed on the page before the first such link and use `rel="sponsored nofollow"`. See `disclosure.html`.
-- At launch (21 December 2026) **no reviews have been published yet** — the homepage says so openly.
+- At launch (21 December 2026) **no reviews have been published yet**, the homepage says so openly.
 
 ## Adding a review
 
 1. Copy `review-template.html` to `reviews/product-name.html`.
 2. Replace every `[BRACKETED]` placeholder with real findings; delete sections that do not apply.
 3. Add the review to `index.html` (Latest reviews) and to `sitemap.xml` with the current date.
-4. Commit to `main` — GitHub Pages redeploys automatically.
+4. Commit to `main`, GitHub Pages redeploys automatically.
 
 ## DNS (Dynadot) for GitHub Pages
 
@@ -57,15 +57,15 @@ Then in GitHub → repository **Settings → Pages**: custom domain `digitalprom
 
 ## Notes
 
-- Internal links use root-relative paths (`/about.html` etc.), which work on the custom domain. On the `github.io` project subpath the styling/links will not resolve — use the custom domain.
+- Internal links use root-relative paths (`/about.html` etc.), which work on the custom domain. On the `github.io` project subpath the styling/links will not resolve, use the custom domain.
 - No build step, no dependencies, no tracking scripts.
 
 ## Buyer guides (articles/)
 
-- `articles/jvzoo-vs-warriorplus.html` — JVZoo vs WarriorPlus marketplaces compared
-- `articles/how-to-spot-fake-digital-product-reviews.html` — spotting fake/thin affiliate reviews
-- `articles/digital-product-upsells-and-refunds.html` — funnels, OTOs, subscriptions, guarantees
-- `articles/before-you-buy-a-digital-product.html` — pre-purchase checklist for software/AI/courses
+- `articles/jvzoo-vs-warriorplus.html`, JVZoo vs WarriorPlus marketplaces compared
+- `articles/how-to-spot-fake-digital-product-reviews.html`, spotting fake/thin affiliate reviews
+- `articles/digital-product-upsells-and-refunds.html`, funnels, OTOs, subscriptions, guarantees
+- `articles/before-you-buy-a-digital-product.html`, pre-purchase checklist for software/AI/courses
 
 All four are original, general guides with no affiliate links, internal links between them, and disclosure notices.
 
